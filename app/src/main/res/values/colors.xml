@@ -1,0 +1,6 @@
+<resources>
+    <color name="purple_500">#2830A0</color><color name="purple_700">#20268A</color>
+    <color name="game_background">#121212</color><color name="game_red">#FF5A54</color>
+    <color name="game_red_tint">#402020</color><color name="game_muted">#A7A3A8</color>
+    <color name="game_green">#34C759</color><color name="game_green_tint">#10391D</color>
+</resources>
